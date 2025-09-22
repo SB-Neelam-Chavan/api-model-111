@@ -1,0 +1,12 @@
+type: string
+x-stoplight:
+  id: c7olc6bprs3dy
+enum:
+  - submitted
+  - pending_approval
+  - approved
+  - closed
+  - rejected
+description: Decommission request status
+example: pending_approval
+default: submitted

@@ -1,0 +1,31 @@
+type: object
+x-stoplight:
+  id: r8p5sn0t5q8p8
+title: Parameter Review
+description: The results of reviewing a parameter for a path or method in an API design document.
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: lfku3cwcz7lv3
+  parameterName:
+    type: string
+    description: The name of the parameter this review is for
+    x-stoplight:
+      id: 7sw6uaq0h09bt
+  properName:
+    $ref: ../models/Check.yaml
+    x-stoplight:
+      id: 3ap46izkfg59u
+  description:
+    $ref: ../models/Check.yaml
+    x-stoplight:
+      id: ophzc48j8jpcy
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: olwk288bugwro
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    x-stoplight:
+      id: vzxoe4sar3w8z

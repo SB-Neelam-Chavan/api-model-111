@@ -1,0 +1,22 @@
+title: Change
+x-stoplight:
+  id: 62ln6m6qfna94
+type: object
+description: 'A change descripton, compromised of a summary of the change(s) and the editor''s email'
+required:
+  - summary
+  - editedBy
+properties:
+  summary:
+    type: string
+    x-stoplight:
+      id: h3knclsn8kls4
+    description: An itemized summary of changes
+    example: 'Added new operations POST /quote and PATCH /quote/{id}'
+  editedBy:
+    type: string
+    x-stoplight:
+      id: bnk30a04wz0lo
+    format: email
+    example: user@example.com
+    description: Person who edited the change summary

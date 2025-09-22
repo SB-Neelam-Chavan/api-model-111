@@ -1,0 +1,43 @@
+type: object
+x-stoplight:
+  id: c2bq000zb4ymk
+description: Key Performance Indicator (KPI) for an API.
+required:
+  - id
+  - createdAt
+  - updatedAt
+  - api
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: x0yhh5ncd1567
+    description: Database identifier
+  definition:
+    type: string
+    x-stoplight:
+      id: qryrzkdga82f6
+    description: Formalized definition for the KPI
+    default: 90% of quotes are converted to orders within 10seconds
+  editedBy:
+    type: string
+    x-stoplight:
+      id: tursxqgeczpru
+    format: email
+    description: Person who last edited this KPI
+    example: user@example.com
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 5bvdmgxaxtp9x
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: yp01dg8wzmzcl
+  api:
+    $ref: ./API.yaml
+    x-stoplight:
+      id: oyq540nlop14p
+    description: KPI relates to this API

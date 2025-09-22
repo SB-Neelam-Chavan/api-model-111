@@ -1,0 +1,15 @@
+title: Contact
+x-stoplight:
+  id: tmcojjew5gwwb
+type: object
+properties:
+  email:
+    type: string
+    x-stoplight:
+      id: 6ugvfsjcnild9
+    format: email
+  details:
+    type: string
+    x-stoplight:
+      id: 54r6l9qjpyfqg
+description: Technical Requirements contact info

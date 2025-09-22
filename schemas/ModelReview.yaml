@@ -1,0 +1,38 @@
+type: object
+x-stoplight:
+  id: hssetkvzewxo0
+title: Model Review
+description: The results of reviewing one model in an API design document.
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: 2c8j4tn177nq9
+  modelName:
+    type: string
+    description: The name of the model being reviewed
+    x-stoplight:
+      id: i062yz27ywjub
+  title:
+    $ref: ../models/Check.yaml
+    description: The results of reviewing the name (title) of the model
+    x-stoplight:
+      id: 89zrgt4yix6cs
+  description:
+    $ref: ../models/Check.yaml
+    description: The results of reviewing the description
+    x-stoplight:
+      id: i00alljcw1qdj
+  fields:
+    $ref: ../models/Check.yaml
+    description: The results of reviewing the fields on the model
+    x-stoplight:
+      id: mywodrnuj2nyl
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: v79tpawr9rn1i
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    x-stoplight:
+      id: yy6biiqmq1z0h

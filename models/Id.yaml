@@ -1,0 +1,7 @@
+title: Id
+x-stoplight:
+  id: p4j8rhu9svl8e
+type: integer
+example: 101
+readOnly: true
+description: Database identifier

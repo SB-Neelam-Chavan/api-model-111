@@ -1,0 +1,66 @@
+type: object
+x-stoplight:
+  id: g9twdj7u9heeg
+description: A notification for the attention of the API community.
+required:
+  - id
+  - title
+  - createdAt
+  - updatedAt
+  - ReadNotification
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: zqjj3ceuix763
+    description: Database identifier
+  title:
+    type: string
+    x-stoplight:
+      id: nyuo4bgu63m37
+    description: Short title for this notification
+    example: New Quote API major version is available
+  content:
+    type: string
+    x-stoplight:
+      id: w6hczrz7ps39r
+    description: 'Notification content, composed by the API team'
+    example: Quote V4 includes operations to edit or cancel quote lines. The data model has been refactored.
+  postedOn:
+    type: string
+    format: date-time
+    x-stoplight:
+      id: bmoozxt5nmmsg
+    example: '2025-08-11T05:49:57.000Z'
+    description: Date the notification is posted. It may be a future date.
+  editedBy:
+    type: string
+    x-stoplight:
+      id: 63a7a5lqmxwtf
+    description: 'Person who last edited this notification, typically a member of the API team'
+    example: user@se.com
+  linkedTo:
+    type: string
+    x-stoplight:
+      id: xxrc5mf533213
+    format: uri
+    description: 'Path to an API portal page with details related to the API, proxy or version'
+    example: 'https://developer.api.se.com/catalog/quote'
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: trfx1k35ek5v1
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: f4s2xzo6lo14e
+  ReadNotification:
+    type: array
+    x-stoplight:
+      id: 5e029t9eq8ocl
+    items:
+      $ref: ./ReadNotification.yaml
+      x-stoplight:
+        id: g2y7gm5p5rn75

@@ -1,0 +1,21 @@
+type: object
+x-stoplight:
+  id: wun2o0l0abg9d
+description: 'Application id and name registered within the SE Asset Management system. If the application is both an API consumer and a proxy provider, it shares one of these records.'
+required:
+  - assetId
+  - assetName
+properties:
+  assetId:
+    type: string
+    x-stoplight:
+      id: 3mq07io0l8rv6
+    description: Unique asset id for this application
+    example: '50600'
+  assetName:
+    type: string
+    x-stoplight:
+      id: vdz1dkv06zysq
+    description: Application asset name
+    example: SE API Management
+title: Application Asset

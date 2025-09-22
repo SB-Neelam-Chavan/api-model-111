@@ -1,0 +1,51 @@
+type: object
+x-stoplight:
+  id: vhpvfnbseemka
+title: Environment
+description: 'Relationship between one set of requirements, and one specific SEAPIM deployment environment, CORS domain configuration, providers and consumers.'
+required:
+  - id
+  - environment
+  - createdAt
+  - updatedAt
+  - environmentDomains
+  - environmentProviders
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: uhqaw7zgssc7w
+    description: Database identifier
+  environment:
+    $ref: ./SEAPIMEnvironment.yaml
+    x-stoplight:
+      id: kl1exaeuqjze7
+    description: A SEAPIM deployment environment
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: trnuhstdkbv9y
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: 6qm4498rhsi27
+  environmentDomains:
+    type: array
+    x-stoplight:
+      id: vm5gwnkp7w44f
+    description: List of application domains used for CORS configuration
+    items:
+      $ref: ./EnvironmentDomain.yaml
+      x-stoplight:
+        id: 7uhtvhs2aa0wz
+  environmentProviders:
+    type: array
+    x-stoplight:
+      id: yfse4jfzo8hk4
+    description: Environment-specific list of API provider applications (backends)
+    items:
+      $ref: ./EnvironmentProvider.yaml
+      x-stoplight:
+        id: ao03cymysy7ii

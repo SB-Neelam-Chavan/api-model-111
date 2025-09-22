@@ -1,0 +1,42 @@
+type: object
+x-stoplight:
+  id: dnqx153z82oq0
+title: Review
+description: 'All the information related to a review. Only values that exist will be what is either currently needing to be address, or already been approved. If there are aspects of a design that do not appear to have a record of that entity being reviewed, then it''s expected that it was good from the start.'
+required:
+  - id
+  - paths
+  - models
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: eanl9zd6b1re5
+  paths:
+    type: array
+    description: Paths that have been reviewed as part of this version's review
+    items:
+      $ref: ./PathReview.yaml
+      x-stoplight:
+        id: dn34p7a2unjhi
+    x-stoplight:
+      id: berb3606vxs7o
+  models:
+    type: array
+    description: Models that have been reviewed as part of this Review
+    items:
+      $ref: ./ModelReview.yaml
+      x-stoplight:
+        id: ocfnee8aq55x5
+    x-stoplight:
+      id: x2y1hl158wo3x
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: we4alitstey60
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    x-stoplight:
+      id: nxf5zy2kr3fyy

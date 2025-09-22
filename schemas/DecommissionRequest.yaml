@@ -1,0 +1,49 @@
+type: object
+x-stoplight:
+  id: jsvr4ooiriok5
+description: |-
+  Support request to
+
+  - deactivate a SEAPIM consumer application with its API subscriptions
+
+  - deactivate an API and all of its consuming application subscriptions
+
+  If consumer is populated, it means that the request is to deactivate a specific app.
+required:
+  - id
+  - requestStatus
+  - createdAt
+  - updatedAt
+  - ticket
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: zvayrelwvk8e5
+    description: Database identifier
+  requestStatus:
+    $ref: ./DecommissionRequest_requestStatus.yaml
+    x-stoplight:
+      id: 9cagvl9qwyw0v
+    description: Request status
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: ul2g5xfy5q928
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: o8aximxvzhtpj
+  consumer:
+    $ref: ./Consumer.yaml
+    x-stoplight:
+      id: 6l6js8ayjzm2d
+    description: A specific consumer application to decommission
+  ticket:
+    $ref: ./Ticket.yaml
+    x-stoplight:
+      id: v4k4mu4ol8jfi
+    description: 'Common ticketing attributes, shared by all requests'
+title: Decommission Request

@@ -1,0 +1,33 @@
+type: object
+x-stoplight:
+  id: a61t6l8xwzklm
+title: Security
+description: Attack and data protection at the proxy level.
+required:
+  - id
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: 7sat8qgalebkf
+    description: Database identifier
+  threatProtection:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: j09fl8upj2dy3
+  payloadLogging:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: vfsq5cfvi28nr
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: sa1a8600hg106
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: 7rdce90ybisk1

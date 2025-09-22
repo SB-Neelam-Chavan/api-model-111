@@ -1,0 +1,43 @@
+type: object
+x-stoplight:
+  id: rh1qpu3xo58vk
+description: A request for the cyber team to certify a specific version of an API. The certification assessment tests the API for any security vulnerabilities and for compliance with approved authentication patterns. They will also rate its risk level.
+required:
+  - id
+  - requestStatus
+  - createdAt
+  - updatedAt
+  - ticket
+  - version
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: d2v3sn1gt5e8d
+    description: Database identifier
+  requestStatus:
+    $ref: ./CertificationRequest_requestStatus.yaml
+    x-stoplight:
+      id: uz8j3dmc96c3c
+    description: Request status
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: vwqbpbgd4lfp2
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: voac8vc01ot4s
+  ticket:
+    $ref: ./Ticket.yaml
+    x-stoplight:
+      id: zm4kwlt7e50j2
+    description: 'Common ticketing attributes, shared by all requests'
+  version:
+    $ref: ./Version.yaml
+    x-stoplight:
+      id: 7uva4p7dwqmsn
+    description: API version to be certified
+title: Certification Request

@@ -1,0 +1,183 @@
+type: object
+x-stoplight:
+  id: mqdaszq93bfeb
+title: API
+description: The top level of an API hierarchy (API > Proxy > Version) representing a business user's concept of an API which is version-independent.
+required:
+  - id
+  - name
+  - status
+  - certificationStatus
+  - isPublished
+  - isPartner
+  - createdAt
+  - updatedAt
+  - apiOwner
+  - capabilities
+  - certifications
+  - futureGoals
+  - exceptions
+  - kpis
+  - proxies
+  - ratings
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    description: Database identifier
+    x-stoplight:
+      id: 202m8y3dszjd8
+  name:
+    type: string
+    x-stoplight:
+      id: n05rldpcg7typ
+    description: 'Unique API name, typically describing the primary resource on which the API operates'
+    example: Quote
+  status:
+    $ref: ./API_status.yaml
+    x-stoplight:
+      id: emn94u38vu7q9
+    description: 'API lifecycle status, which is derived from the status of child proxies'
+  certificationStatus:
+    $ref: ./API_certificationStatus.yaml
+    x-stoplight:
+      id: lf4w6woal5oox
+    description: Current certification status
+  isPublished:
+    type: boolean
+    x-stoplight:
+      id: ig35lxof7q8me
+    description: Whether or not the API is visible to general users browsing the catalog
+    default: true
+  isPartner:
+    type: boolean
+    x-stoplight:
+      id: wlu10q1gesu1m
+    description: Whether or not the API is for use by SE partners
+    default: false
+  businessArea:
+    type: string
+    x-stoplight:
+      id: t0iewjcylkv2n
+    description: Business area which the API is designed to support. The set of values originates from the SE Asset Management system
+    example: Sales
+  domain:
+    $ref: ./API_domain.yaml
+    x-stoplight:
+      id: bgwpa59i9dkhz
+    description: Business domain that owns this API
+  files:
+    x-stoplight:
+      id: 52tssi2kr0mxy
+    description: 'List of files, curated by the API owner'
+    type: array
+    items:
+      $ref: ../models/File.yaml
+      x-stoplight:
+        id: 1mf8nv3aalxbz
+  assetId:
+    type: string
+    x-stoplight:
+      id: 8mmeesbyvmfzo
+    description: Unique identifier for this API in the SE Asset Managment system
+    example: '54321'
+  vision:
+    type: string
+    x-stoplight:
+      id: w6ziz37qn1wec
+    description: API owner's vision for the API
+    example: One API to support all quotation use cases across regions
+  editedBy:
+    type: string
+    x-stoplight:
+      id: g5jqbmzyadhpu
+    format: email
+    description: Person who last edited this record
+    example: user@example.com
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 8lk1qmng2azpz
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: x2p0x6fvs7dvm
+  apiOwner:
+    $ref: ./Stakeholder.yaml
+    x-stoplight:
+      id: oo69x1s906jyp
+    description: Person who owns this API
+  latestProxy:
+    $ref: ./Proxy.yaml
+    x-stoplight:
+      id: sxgv2qm34bc97
+    description: 'Latest API proxy which is a component that runs on the SEAPIM API platform, managing API traffic'
+  capabilities:
+    type: array
+    x-stoplight:
+      id: kolkxcfw33oog
+    description: 'List of business capabilities which the API is designed to support. They must all have the same parent business area, as defined within the SE Asset Management system'
+    items:
+      $ref: ./Capability.yaml
+      x-stoplight:
+        id: 0mon11ok8957i
+  certifications:
+    type: array
+    x-stoplight:
+      id: 0gfldh67z9v63
+    description: List of completed certification records for this API
+    items:
+      $ref: ./Certification.yaml
+      x-stoplight:
+        id: h3cw5jlmfo07t
+  futureGoals:
+    type: array
+    x-stoplight:
+      id: 6fz7kbtlbyffo
+    description: List of future goals related to the intended evolution of this API
+    items:
+      $ref: ./FutureGoal.yaml
+      x-stoplight:
+        id: ucad5qc1ki2ap
+  exceptions:
+    type: array
+    x-stoplight:
+      id: 72f6k2dkjpllu
+    description: List of exceptions for this API raised due to deviations from the SE API design standards
+    items:
+      $ref: ./Exception.yaml
+      x-stoplight:
+        id: 09ktt44rjjgxe
+  kpis:
+    type: array
+    x-stoplight:
+      id: mpxdiz7fvp884
+    description: List of business-defined Key Performance Indicators (KPIs) for this API
+    items:
+      $ref: ./KPI.yaml
+      x-stoplight:
+        id: 4h9wt6lyfqc2l
+  proxies:
+    type: array
+    x-stoplight:
+      id: cs209ox6pluiw
+    description: List of proxies for this API. Each proxy is associated with a major version
+    items:
+      $ref: ./Proxy.yaml
+      x-stoplight:
+        id: mq4obr1un3obp
+  ratings:
+    type: array
+    x-stoplight:
+      id: hex694kcolm5w
+    description: List of user ratings for this API
+    items:
+      $ref: ./Rating.yaml
+      x-stoplight:
+        id: 7m2xycvqj6cx6
+  score:
+    $ref: ./Score.yaml
+    x-stoplight:
+      id: 0b55g55rca5nu
+    description: 'Assessed quality score for this API. Scoring is based on criteria defined for good quality API documentation, implementation, and completeness of catalog information for the API, its latest proxy and version.'

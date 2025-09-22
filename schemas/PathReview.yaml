@@ -1,0 +1,46 @@
+type: object
+x-stoplight:
+  id: 276u531m5idgr
+title: Path Review
+description: The results of reviewing on path in an API design document.
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: sd3mwl31ofmxc
+  path:
+    type: string
+    description: The path that this review is for
+    x-stoplight:
+      id: mhuyohprowle3
+  pathName:
+    $ref: ../models/Check.yaml
+    description: The results of reviewing the path
+    x-stoplight:
+      id: m8dcyfnpja7sn
+  methods:
+    type: array
+    description: The reviews for methods that are on this path
+    items:
+      $ref: ./MethodReview.yaml
+      x-stoplight:
+        id: 6lhyhk9rfakb6
+    x-stoplight:
+      id: tftj4rl5uost6
+  parameters:
+    type: array
+    description: The reviews for parameters that are on this path
+    items:
+      $ref: ./ParameterReview.yaml
+      x-stoplight:
+        id: fz6h3wilvtwca
+    x-stoplight:
+      id: 9pus97xjzl43b
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: y01ylxb73clwz
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    x-stoplight:
+      id: dg34vz8m8v267

@@ -1,0 +1,19 @@
+title: RowValue
+x-stoplight:
+  id: d7rxuzkgsntpa
+type: object
+description: Capture the answer and possibly the details to this question
+required:
+  - appliesToApi
+properties:
+  appliesToApi:
+    type: boolean
+    x-stoplight:
+      id: npdms8oakxhvh
+    description: Capturing yes or no if this applies to the API
+  details:
+    type: string
+    x-stoplight:
+      id: a3495z5bomrbv
+    format: markdown
+    description: 'If this question requires more details, they are captured here.'

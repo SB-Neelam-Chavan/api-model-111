@@ -1,0 +1,36 @@
+type: object
+x-stoplight:
+  id: 2nwjtt96cdluj
+title: Mediation
+description: Alterations to an API request to add/remove/validate information prior to sending API request to backend.
+required:
+  - id
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: lxaj8iqu3w6sh
+  dataValidation:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: 7s0b4lqyotty1
+  errorResponseMapping:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: bbs3euu2luv3v
+  conditionalServerRouting:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: 7ujrbp70a4dc4
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 1w15ha8xumgiq
+  updatedAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: ydr7sowsn264l

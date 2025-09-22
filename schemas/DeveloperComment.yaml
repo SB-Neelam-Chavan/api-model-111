@@ -1,0 +1,38 @@
+type: object
+x-stoplight:
+  id: wh0krsahzuf6b
+title: Developer Comment
+description: A comment left by a developer which gives any insight to custom implementation details which this developer did that they think would be helpful for future developers to know about.
+required:
+  - id
+  - createdAt
+  - updatedAt
+  - Requirement
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    description: Database identifier
+    x-stoplight:
+      id: gl25r532hbbxv
+  comment:
+    type: string
+    x-stoplight:
+      id: c25c8ctkhmbpp
+  editedBy:
+    type: string
+    x-stoplight:
+      id: wzw2kl6vqigky
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 2eityo630779r
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: ssgz0ctvv08we
+  Requirement:
+    $ref: ./Requirement.yaml
+    x-stoplight:
+      id: felx1snn6p80q

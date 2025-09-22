@@ -1,0 +1,40 @@
+type: object
+x-stoplight:
+  id: hbtdpkidenshq
+title: Provider Connectivity
+required:
+  - id
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: q799up6dlqf7v
+  connectionTimeout:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: v6t0jaja4n2mg
+  ioTimeout:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: g8po6n1xp3fe3
+  regionalServerRouting:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: 333kegu2hc02d
+  twoWaySsl:
+    $ref: ../models/RowValue.yaml
+    x-stoplight:
+      id: xc2w52di92irp
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 9lc3u8uqgxopf
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: pu26z0jeiyfwo
+description: Details related to configuring how SEAPIM Connects with the backend (networking only).

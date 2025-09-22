@@ -1,0 +1,52 @@
+type: object
+x-stoplight:
+  id: 0y7oatg47gatn
+title: Testing Consumer
+description: One consuming application that is intended to be onboarded as part of new proxy development.
+required:
+  - id
+  - directFromBrowser
+  - createdAt
+  - updatedAt
+  - domains
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: lnspwgiaioz6r
+  assetId:
+    type: string
+    x-stoplight:
+      id: tjjriic9w7qrd
+  callRate:
+    type: string
+    x-stoplight:
+      id: 0mnoyhni0ukfx
+  directFromBrowser:
+    type: boolean
+    x-stoplight:
+      id: cak4uuuh6mmkd
+  identityProvider:
+    x-stoplight:
+      id: gaulw3or6bf70
+    enum:
+      - PING
+      - CIAM
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: qyarhm5i055lq
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: hrd8odtwvwjro
+  domains:
+    x-stoplight:
+      id: eliknwo04zbc0
+    type: array
+    items:
+      $ref: ./EnvironmentDomain.yaml
+      x-stoplight:
+        id: wswxtx7qv2ro4

@@ -1,0 +1,30 @@
+type: object
+x-stoplight:
+  id: aab2kppmfcp2m
+title: Support Contact
+description: Backend and technical support contacts for a proxy.
+required:
+  - id
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: 2zzdij4soocjj
+  providerContact:
+    $ref: ../models/Contact.yaml
+    x-stoplight:
+      id: 0ku9wktgpp5sm
+  primaryContact:
+    $ref: ./SupportContact.yaml
+    x-stoplight:
+      id: k31am06i8s9gx
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: 9rvhznw37srln
+  updatedAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: 4k0jpqb26dwx6

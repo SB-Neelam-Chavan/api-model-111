@@ -1,0 +1,45 @@
+type: object
+x-stoplight:
+  id: dofmu28g6ek0z
+description: Support request that asks for an API owner to be changed.
+title: Role Change Request
+required:
+  - id
+  - newApiOwner
+  - requestStatus
+  - createdAt
+  - updatedAt
+  - ticket
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: atqrag4bx61qk
+    description: Database identifier
+  newApiOwner:
+    type: string
+    x-stoplight:
+      id: 38hlwnq7tsfm8
+    format: email
+    description: Email for the new API owner
+    example: user@se.com
+  requestStatus:
+    $ref: ./RoleChangeRequest_requestStatus.yaml
+    x-stoplight:
+      id: 9yxevxukp3959
+    description: Request status
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: lqy8dpvszb78a
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: 8lld8fh2xzatq
+  ticket:
+    $ref: ./Ticket.yaml
+    x-stoplight:
+      id: de8sebdlznq52
+    description: 'Common ticketing attributes, shared by all requests'

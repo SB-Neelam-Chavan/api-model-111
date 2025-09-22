@@ -1,0 +1,48 @@
+type: object
+x-stoplight:
+  id: d1b11s6jljrgx
+title: Defect
+description: One problem identified by Spectral system (The same tool used in AViD).
+required:
+  - id
+  - createdAt
+  - updatedAt
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    description: Database identifier
+    x-stoplight:
+      id: ip29uu7eckdgt
+  error:
+    type: string
+    description: the error that was identified
+    x-stoplight:
+      id: 7f0w59vmpuleb
+  path:
+    type: array
+    minItems: 1
+    description: yaml/json path to where the error is located in the document
+    items:
+      type: string
+      x-stoplight:
+        id: io8ikqzfd1nd3
+    x-stoplight:
+      id: v2u4mw17k4s7j
+  severity:
+    type: string
+    enum:
+      - Error
+      - Warning
+      - Information
+      - Hint
+    description: The type of error that is identified
+    x-stoplight:
+      id: fvthfkptzwjya
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    x-stoplight:
+      id: q2w6d4xe27edk
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    x-stoplight:
+      id: q9ciuydk1rmqs

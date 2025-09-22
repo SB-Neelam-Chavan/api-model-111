@@ -1,0 +1,20 @@
+title: File
+x-stoplight:
+  id: x3kkogwqu2rr0
+type: object
+description: 'File reference, compromised of a purpose and path to the storage location.'
+required:
+  - purpose
+  - path
+properties:
+  purpose:
+    type: string
+    x-stoplight:
+      id: y663o9956gyyk
+    description: 'Purpose of the document, meaningful to users'
+  path:
+    type: string
+    description: Path to the document storage location
+    x-stoplight:
+      id: ag08f3ywspizi
+    format: uri

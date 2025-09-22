@@ -1,0 +1,59 @@
+type: object
+x-stoplight:
+  id: cfwyvqh0jeabb
+title: Development Request
+description: Support request that asks for an API proxy to be created or enhanced for an API version. The version will be determined during an API design review.
+required:
+  - id
+  - requestStatus
+  - createdAt
+  - updatedAt
+  - ticket
+  - reviewSlot
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: 1pmc2phd52r62
+    description: Database identifier
+  requestStatus:
+    $ref: ./DevelopmentRequest_requestStatus.yaml
+    x-stoplight:
+      id: 7yqvv4sdle44q
+    description: Request status
+  summary:
+    type: string
+    x-stoplight:
+      id: n034z1djulc66
+    description: Summary of the purpose and scope of this request
+    example: Our application needs some addition functionality to support a new mobile use case
+  draftApiName:
+    type: string
+    x-stoplight:
+      id: 65ilg5wcvbzn2
+    description: 'Draft/proposed API name, subject to change and alignment to naming standards during the design review'
+    example: Quote
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: 6s0xtmubmghks
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: vq6p7908oo6zt
+  ticket:
+    $ref: ./Ticket.yaml
+    x-stoplight:
+      id: sm0vllhioz9lq
+    description: 'Common ticketing attributes, shared by all requests'
+  reviewSlot:
+    type: array
+    x-stoplight:
+      id: 06lxewmc3lvjl
+    description: User-selected design review timeslot
+    items:
+      $ref: ./ReviewSlot.yaml
+      x-stoplight:
+        id: ot6q93yi1bmrw

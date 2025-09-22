@@ -1,0 +1,12 @@
+type: string
+x-stoplight:
+  id: qlfszy74mn8fq
+enum:
+  - minute
+  - hour
+  - day
+  - week
+  - month
+example: hour
+title: ''
+description: Seapim quota time unit

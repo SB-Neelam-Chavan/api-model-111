@@ -1,0 +1,156 @@
+type: object
+x-stoplight:
+  id: l3pzo55r00ct2
+title: Requirement
+description: 'Main entry point for the technical requirements for a given proxy. One instance of this model is one iteration of a proxy''s technical requirements. Each proxy has a list of these, which can be thought of the revision history for this proxy over time.'
+required:
+  - id
+  - isWorkInProgress
+  - createdAt
+  - updatedAt
+  - developerComments
+  - environments
+  - mediation
+  - pathMappings
+  - payloadSize
+  - providers
+  - security
+  - supportContacts
+  - consumers
+  - trafficManagement
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: vtsguwpg8pzl2
+  status:
+    enum:
+      - missing
+      - provided
+      - complete
+      - change
+    description: The submission and review status for this set
+    x-stoplight:
+      id: 6z9sjkal61uj3
+  isWorkInProgress:
+    type: boolean
+    description: Is this set of requirements being edited or have they been submitted?
+    x-stoplight:
+      id: h5g710th028qi
+  documents:
+    type: object
+    description: 'List of files associated with these requirements. '
+    properties:
+      sequenceDiagram:
+        type: string
+        x-stoplight:
+          id: 4ye2jm138m8ln
+        description: 'The call sequence diagram for at least one consumer, passing through SEAPIM, to the end handler of one or more requests.'
+      additionalDocuments:
+        type: array
+        x-stoplight:
+          id: eav84b8i1xzvn
+        description: List of additional documentaiton that might be supportive to users who are looking to understand the implementation of this API.
+        items:
+          x-stoplight:
+            id: n1zehevnprtzv
+          type: string
+          format: email
+    x-stoplight:
+      id: cibsd7mrddk1h
+  permissions:
+    type: object
+    description: "Object  granting explicity permissions to users who may not have access through other methods.\r\nAPI Owner, Review Requesters and Admins will not be in this list unless they were present before  becoming one of these three"
+    properties:
+      editors:
+        type: array
+        x-stoplight:
+          id: aaclcxsn7g3li
+        description: List of users who are allowed to make changes to these requirements.
+        items:
+          x-stoplight:
+            id: 23ycli3c0k5sh
+          type: string
+          format: email
+    x-stoplight:
+      id: 4tzzx86ouiwfb
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: tsculqq4rqmwf
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: 27g8i2bojvhlh
+  developerComments:
+    type: array
+    items:
+      $ref: ./DeveloperComment.yaml
+      x-stoplight:
+        id: pdghcr75j9ucr
+    x-stoplight:
+      id: gr70ief5wlh64
+  environments:
+    type: object
+    description: 'Object containing each SEAPIM environment that this proxy is deployedto, or going to be deployed to.'
+    properties:
+      dev:
+        $ref: ./Environment.yaml
+        x-stoplight:
+          id: jgh2cssmqw1e7
+      qa:
+        $ref: ./Environment.yaml
+        x-stoplight:
+          id: 0p0j5pl0bvokl
+      preprod:
+        $ref: ./Environment.yaml
+        x-stoplight:
+          id: n2qjd0j3i1z2h
+      prod:
+        $ref: ./Environment.yaml
+        x-stoplight:
+          id: 7l4svynnsylto
+    x-stoplight:
+      id: z5kr9on4yeypg
+  mediation:
+    $ref: ./Mediation.yaml
+    x-stoplight:
+      id: vh5ygcgn7wbhn
+  pathMappings:
+    type: array
+    items:
+      $ref: ./PathMapping.yaml
+      x-stoplight:
+        id: ul80z73etx9j6
+    x-stoplight:
+      id: 5mgimqmd4tonf
+  payloadSize:
+    $ref: ./PayloadSize.yaml
+    x-stoplight:
+      id: 2shb24gd6ltm9
+  providers:
+    $ref: ./ProviderConnectivity.yaml
+    x-stoplight:
+      id: jayvodiqb7snv
+  security:
+    $ref: ./Security.yaml
+    x-stoplight:
+      id: e8s2d6vx8ocwn
+  supportContacts:
+    $ref: ./SupportContact.yaml
+    x-stoplight:
+      id: cr5q0ddirhug7
+  consumers:
+    x-stoplight:
+      id: 5ccg2jtk7u9rw
+    type: array
+    items:
+      $ref: ./TestingConsumer.yaml
+      x-stoplight:
+        id: nl5a6yds58vf5
+  trafficManagement:
+    $ref: ./TrafficManagement.yaml
+    x-stoplight:
+      id: ataqwqmt9du7d

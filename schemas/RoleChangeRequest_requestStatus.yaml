@@ -1,0 +1,11 @@
+type: string
+x-stoplight:
+  id: 5iz0g2hyalcdb
+enum:
+  - submitted
+  - pending_approval
+  - approved
+  - closed
+  - rejected
+description: Role change request status
+example: pending_approval

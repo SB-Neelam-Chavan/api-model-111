@@ -1,0 +1,130 @@
+type: object
+x-stoplight:
+  id: vkvgvmtxwqxce
+description: 'Person with some involvement in an API lifecycle, identified by their email and optionally a SESA id.'
+required:
+  - id
+  - email
+  - createdAt
+  - updatedAt
+  - ownedApis
+  - ownedConsumers
+  - requestedExceptions
+  - apiOwnerForTickets
+  - appOwnerForTickets
+  - requesterForTickets
+  - ratings
+  - readNotifications
+properties:
+  id:
+    $ref: ../models/Id.yaml
+    x-stoplight:
+      id: ttwde1zl7mme6
+    description: Database identifier
+  email:
+    type: string
+    x-stoplight:
+      id: ynsyyuexn7rja
+    description: Unique email address for this stakeholder
+    example: user@example.com
+  roles:
+    type: array
+    x-stoplight:
+      id: 6i8rmg1yxedn8
+    description: 'Stakeholder roles. If not set, user is the default role.'
+    items:
+      x-stoplight:
+        id: 7dt477a9ir8d6
+      enum:
+        - user
+        - admin
+        - api_owner
+        - app_owner
+  sesaId:
+    type: string
+    x-stoplight:
+      id: 666s5a28urlv1
+    description: Schneider electric corporate id
+    example: SESA12345
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: abc1kighwgj9w
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: 9o7pm0w8o34bz
+  ownedApis:
+    type: array
+    x-stoplight:
+      id: nr425z53rk49q
+    description: List of APIs owned by this stakeholder
+    items:
+      $ref: ./API.yaml
+      x-stoplight:
+        id: 209i6n826a5y2
+  ownedConsumers:
+    type: array
+    x-stoplight:
+      id: ovnfm3dwuhabc
+    description: List of consumer applications owned by this stakeholder
+    items:
+      $ref: ./Consumer.yaml
+      x-stoplight:
+        id: r966lafl63kkx
+  requestedExceptions:
+    type: array
+    x-stoplight:
+      id: 1raz69doizt8i
+    description: List of API standards exceptions requested by this stakeholder
+    items:
+      $ref: ./Exception.yaml
+      x-stoplight:
+        id: 34lqo421cb18m
+  apiOwnerForTickets:
+    type: array
+    x-stoplight:
+      id: fpxmp9oaiqr0c
+    description: List of Tickets where this stakeholder is the API owner
+    items:
+      $ref: ./Ticket.yaml
+      x-stoplight:
+        id: xezy5a8nxc7uy
+  appOwnerForTickets:
+    type: array
+    x-stoplight:
+      id: te00el5x636ye
+    description: List of Tickets where this stakeholder is the application owner
+    items:
+      $ref: ./Ticket.yaml
+      x-stoplight:
+        id: 8grqebebaigpm
+  requesterForTickets:
+    type: array
+    x-stoplight:
+      id: 76hk7y6j2zivy
+    description: List of Tickets where this stakeholder is the requester
+    items:
+      $ref: ./Ticket.yaml
+      x-stoplight:
+        id: 0v5ctfuo613jf
+  ratings:
+    type: array
+    x-stoplight:
+      id: ce5231y98bq03
+    description: List of ratings posted by this stakeholder
+    items:
+      $ref: ./Rating.yaml
+      x-stoplight:
+        id: ltnqx5dw3h8rt
+  readNotifications:
+    type: array
+    x-stoplight:
+      id: ypqpl38s8hx88
+    description: List of notifications read by this stakeholder
+    items:
+      $ref: ./ReadNotification.yaml
+      x-stoplight:
+        id: kao4lg8a29752

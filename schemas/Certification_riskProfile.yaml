@@ -1,0 +1,9 @@
+type: string
+x-stoplight:
+  id: o6mo3eoxdcc0z
+enum:
+  - high
+  - medium
+  - low
+example: medium
+description: 'Certification risk profile, as assessed by the cyber team: high, medium or low.'

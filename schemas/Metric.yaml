@@ -1,0 +1,67 @@
+type: object
+x-stoplight:
+  id: a7k857rs85hxp
+description: |-
+  Traffic metrics for a specific API proxy.
+
+  The fields are defined as read-only because the data originates from the SEAPIM platform.
+required:
+  - proxyName
+  - totalCalls0_30Days
+  - totalCalls30_60Days
+  - createdAt
+  - updatedAt
+  - proxy
+properties:
+  proxyName:
+    type: string
+    x-stoplight:
+      id: 3jw6lz9amgfqf
+    example: API-Design-Review-V1
+    description: Name of the proxy that generated these metrics
+    readOnly: true
+  totalCalls0_30Days:
+    type: integer
+    x-stoplight:
+      id: 73ai95mwu7fhh
+    description: Total API calls in the last 30 days
+    readOnly: true
+  totalCalls30_60Days:
+    type: integer
+    x-stoplight:
+      id: vjtnvaq2rg525
+    description: 'Total API calls in the last 30-60 days, , calculated as totalCalls30_60Days/30'
+    readOnly: true
+  averageCalls0_30Days:
+    type: integer
+    x-stoplight:
+      id: hdlq0vab6a1t2
+    description: 'Average API calls in the last 30 days, calculated as totalCalls0_30Days/30'
+    readOnly: true
+  averageCalls30_60Days:
+    type: integer
+    x-stoplight:
+      id: gofaxw165t3q2
+    description: Average API calls in the last 30-60 days
+    readOnly: true
+  averageCallTrend:
+    type: integer
+    x-stoplight:
+      id: 98vl0jitsuha2
+    description: 'Difference between the averageCalls0_30Days and averageCalls30_60Days, which indicates a positive or negative trend'
+    readOnly: true
+  createdAt:
+    $ref: ../models/CreatedAt.yaml
+    description: The time this record was created
+    x-stoplight:
+      id: voybz81nbk5lw
+  updatedAt:
+    $ref: ../models/UpdatedAt.yaml
+    description: The time this record was last updated
+    x-stoplight:
+      id: weu4xx0nf7zun
+  proxy:
+    $ref: ./Proxy.yaml
+    x-stoplight:
+      id: 4pig8vi1ddzel
+    description: API proxy that generated these metrics
